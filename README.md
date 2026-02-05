@@ -3,9 +3,9 @@
 </p>
 
 ## About me 💡
+🎓I’m a Journalism graduate specialising in cultural journalism  
+📊 Currently transitioning into **data analysis for media, communication, and digital marketing**.  
 
-🎓I’m a Journalism graduate specialising in cultural journalism
-📊Currently transitioning into **data analysis for media, communication, and digital marketing**.
 
 ### My background 🧩
 ✍️ Editorial writing and research  
